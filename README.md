@@ -23,3 +23,5 @@
 
 `index.html?demo` で自動プレイになります。
 three.js (MIT License) を lib/ に同梱しています。
+
+[MIT](LICENSE) © 2026 いばらにうむ
